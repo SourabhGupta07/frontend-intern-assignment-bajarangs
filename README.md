@@ -1,16 +1,206 @@
-# React + Vite
+🌟 Frontend + Backend Task Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and clean full-stack application built for an internship assignment.
+The project includes user authentication, protected dashboard, task management (CRUD), profile updates, and a Tailwind-powered UI.
 
-Currently, two official plugins are available:
+This system helps users:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Register an account
 
-## React Compiler
+Login securely
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Manage tasks (Create / Read / Update / Delete)
 
-## Expanding the ESLint configuration
+Update their profile
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Logout safely
+
+All backed by Node.js, Express, MongoDB, React, and Tailwind CSS.
+
+🚀 Live Tech Stack
+Frontend
+
+React (Vite)
+
+React Router
+
+Tailwind CSS v4
+
+Axios
+
+Context API Authentication
+
+Backend
+
+Node.js + Express.js
+
+MongoDB + Mongoose
+
+JWT Authentication
+
+bcryptjs Password Hashing
+
+dotenv
+
+CORS
+
+📁 Folder Structure
+frontend-intern-assignment-bajarangs/
+│
+├── frontend/
+│   ├── src/
+│   │   ├── pages/
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── Profile.jsx
+│   │   │   ├── Tasks.jsx
+│   │   ├── components/
+│   │   ├── context/AuthContext.jsx
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   ├── index.css
+│   ├── tailwind.config.js
+│
+├── backend/
+│   ├── controllers/
+│   ├── models/
+│   ├── routes/
+│   ├── middleware/
+│   ├── server.js
+│   ├── .env
+│
+└── README.md
+
+🔐 Features
+🧑‍💻 Authentication
+
+Register new users
+
+Login with JWT
+
+Protected routes
+
+Logout
+
+📝 Tasks Management
+
+Add new tasks
+
+Edit tasks
+
+Delete tasks
+
+Filter by status
+
+Search tasks
+
+Auto-fill sample tasks option
+
+Clean and responsive UI
+
+👤 Profile Section
+
+View profile
+
+Update name
+
+Change password
+
+Email displayed (read-only)
+
+🎨 UI
+
+Fully styled using Tailwind CSS
+
+Responsive for all devices
+
+Clean, modern layout
+
+⚙️ How to Run the Project Locally
+1️⃣ Clone the Repo
+git clone <your-repo-link>
+cd frontend-intern-assignment-bajarangs
+
+2️⃣ Install Dependencies
+Frontend
+cd frontend
+npm install
+
+Backend
+cd ../backend
+npm install
+
+3️⃣ Setup Environment Variables
+
+Inside backend/.env:
+
+PORT=5000
+MONGO_URI=your_mongodb_atlas_url
+JWT_SECRET=your_secret_key
+
+
+To generate JWT secret:
+
+node -e "console.log(require('crypto').randomBytes(64).toString('hex'))"
+
+4️⃣ Start Backend
+cd backend
+npm run dev
+
+5️⃣ Start Frontend
+
+Open a new terminal:
+
+cd frontend
+npm run dev
+
+
+App runs on:
+👉 http://localhost:5173/
+
+Backend runs on:
+👉 http://localhost:5000/
+
+🧪 API Endpoints Overview
+Auth Routes
+Method	Endpoint	Description
+POST	/auth/register	Create new user
+POST	/auth/login	Login user
+Task Routes
+Method	Endpoint	Description
+GET	/tasks	Get all tasks
+POST	/tasks	Create new task
+PUT	/tasks/:id	Update task
+DELETE	/tasks/:id	Delete task
+User Routes
+Method	Endpoint	Description
+GET	/users/me	Get profile
+PUT	/users/me	Update user
+📸 Screenshots (Optional)
+
+(Add your screenshots here once UI is ready)
+
+Login Page  
+Register Page  
+Dashboard  
+Tasks List  
+Profile Page  
+
+🧑‍🏫 What I Learned
+
+This project helped me understand:
+
+How frontend and backend communicate via APIs
+
+JWT authentication flow
+
+Securing routes in React
+
+Using Context API for auth state
+
+Tailwind CSS v4 configuration
+
+MongoDB Atlas connection handling
+
+Debugging backend & frontend issues
